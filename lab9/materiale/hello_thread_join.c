@@ -9,7 +9,7 @@ void *hello_thread(void *v) {
     printf("thread secundar: BUNASIUA, %s!\n", who);
     
     // intarziere pt a evidentia ordinea de executie
-    sleep(1); 
+    sleep(2); 
     return NULL;
 }
 

@@ -32,7 +32,7 @@ int main() {
         return errno;
     }
 
-    // convertim pointer-ul pentru a extrage valoarea
+    // convertim pointer-ul inapoi la int, pentru a extrage valoarea care a fost transmisa direct in pointer
     int final_sum = (int)(long)thread_result_ptr;
     
     printf("thread principal: GATA\n");
