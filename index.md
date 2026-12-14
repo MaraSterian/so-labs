@@ -11,5 +11,5 @@
 | 7 | Comunicare inter-proces - Pipes | [PDF](lab7/so-lab7.pdf) | [materiale](https://github.com/MaraSterian/so-labs/tree/main/lab7/materiale/) |
 | 8 | Comunicare inter-proces - Sockets | [PDF](lab8/so-lab-8.pdf) | [materiale](https://github.com/MaraSterian/so-labs/tree/main/lab8/materiale/) |
 | 9 | Fire de execuție | [PDF](lab9/so-lab-9.pdf) | [materiale](https://github.com/MaraSterian/so-labs/tree/main/lab9/materiale/) |
-| 10 | Sincronizare: mutex, semafoare | [PDF](lab10/so-lab-10.pdf) | [materiale](lab10/materiale/) |
-| 11 | Sincronizare: variabile condiționale, rwlocks | [PDF](lab11/so-lab-11.pdf) | [materiale](lab11/materiale/) |
+| 10 | Sincronizare: mutex, semafoare | [PDF](lab10/so-lab-10.pdf) | [materiale](https://github.com/MaraSterian/so-labs/tree/main/lab10/materiale/) |
+| 11 | Sincronizare: variabile condiționale, rwlocks | [PDF](lab11/so-lab-11.pdf) | [materiale](https://github.com/MaraSterian/so-labs/tree/main/lab11/materiale/) |
